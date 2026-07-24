@@ -1,0 +1,91 @@
+{
+  "test_accuracy": 0.9666388657214345,
+  "num_test_images": 1199,
+  "classification_report": {
+    "Sphynx": {
+      "precision": 0.94,
+      "recall": 0.94,
+      "f1-score": 0.94,
+      "support": 100.0
+    },
+    "Bengal": {
+      "precision": 0.9489795918367347,
+      "recall": 0.93,
+      "f1-score": 0.9393939393939394,
+      "support": 100.0
+    },
+    "Russian Blue": {
+      "precision": 0.9504950495049505,
+      "recall": 0.96,
+      "f1-score": 0.9552238805970149,
+      "support": 100.0
+    },
+    "Persian": {
+      "precision": 1.0,
+      "recall": 0.98,
+      "f1-score": 0.98989898989899,
+      "support": 100.0
+    },
+    "Chihuahua": {
+      "precision": 0.9157894736842105,
+      "recall": 0.87,
+      "f1-score": 0.8923076923076924,
+      "support": 100.0
+    },
+    "Pug": {
+      "precision": 1.0,
+      "recall": 0.97,
+      "f1-score": 0.9847715736040609,
+      "support": 100.0
+    },
+    "Great Pyrenees": {
+      "precision": 0.9900990099009901,
+      "recall": 1.0,
+      "f1-score": 0.9950248756218906,
+      "support": 100.0
+    },
+    "Beagle": {
+      "precision": 0.99,
+      "recall": 0.99,
+      "f1-score": 0.99,
+      "support": 100.0
+    },
+    "Shiba Inu": {
+      "precision": 0.9259259259259259,
+      "recall": 1.0,
+      "f1-score": 0.9615384615384616,
+      "support": 100.0
+    },
+    "Saint Bernard": {
+      "precision": 0.9897959183673469,
+      "recall": 0.97,
+      "f1-score": 0.9797979797979798,
+      "support": 100.0
+    },
+    "Yorkshire Terrier": {
+      "precision": 0.9900990099009901,
+      "recall": 1.0,
+      "f1-score": 0.9950248756218906,
+      "support": 100.0
+    },
+    "Boxer": {
+      "precision": 0.9607843137254902,
+      "recall": 0.98989898989899,
+      "f1-score": 0.9751243781094527,
+      "support": 99.0
+    },
+    "accuracy": 0.9666388657214345,
+    "macro avg": {
+      "precision": 0.9668306910705532,
+      "recall": 0.9666582491582493,
+      "f1-score": 0.9665088872076143,
+      "support": 1199.0
+    },
+    "weighted avg": {
+      "precision": 0.9668357339207161,
+      "recall": 0.9666388657214345,
+      "f1-score": 0.9665017016438932,
+      "support": 1199.0
+    }
+  }
+}

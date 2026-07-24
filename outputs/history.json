@@ -1,0 +1,136 @@
+{
+  "history": [
+    {
+      "phase": "head",
+      "epoch": 1,
+      "train_loss": 1.7771882926716525,
+      "train_acc": 0.6666666666666666,
+      "val_loss": 1.0839570336871678,
+      "val_acc": 0.9777777777777777,
+      "seconds": 131.4919135570526
+    },
+    {
+      "phase": "head",
+      "epoch": 2,
+      "train_loss": 0.7688880011147143,
+      "train_acc": 0.9588235294117647,
+      "val_loss": 0.5143425252702502,
+      "val_acc": 0.9944444444444445,
+      "seconds": 127.81724262237549
+    },
+    {
+      "phase": "head",
+      "epoch": 3,
+      "train_loss": 0.39883309240434683,
+      "train_acc": 0.9764705882352941,
+      "val_loss": 0.29820279843277403,
+      "val_acc": 0.9944444444444445,
+      "seconds": 131.95598459243774
+    },
+    {
+      "phase": "head",
+      "epoch": 4,
+      "train_loss": 0.28210575113109515,
+      "train_acc": 0.9754901960784313,
+      "val_loss": 0.2124903463655048,
+      "val_acc": 0.9944444444444445,
+      "seconds": 131.04256296157837
+    },
+    {
+      "phase": "head",
+      "epoch": 5,
+      "train_loss": 0.2141852986578848,
+      "train_acc": 0.9892156862745098,
+      "val_loss": 0.17315150135093266,
+      "val_acc": 0.9944444444444445,
+      "seconds": 130.49631547927856
+    },
+    {
+      "phase": "head",
+      "epoch": 6,
+      "train_loss": 0.16580611303740855,
+      "train_acc": 0.9911764705882353,
+      "val_loss": 0.13262282129791048,
+      "val_acc": 0.9944444444444445,
+      "seconds": 130.45251441001892
+    },
+    {
+      "phase": "head",
+      "epoch": 7,
+      "train_loss": 0.14105827089618234,
+      "train_acc": 0.9862745098039216,
+      "val_loss": 0.11399967637326983,
+      "val_acc": 0.9944444444444445,
+      "seconds": 130.6023907661438
+    },
+    {
+      "phase": "head",
+      "epoch": 8,
+      "train_loss": 0.11609002763734144,
+      "train_acc": 0.9901960784313726,
+      "val_loss": 0.10255391167269813,
+      "val_acc": 0.9944444444444445,
+      "seconds": 139.62771010398865
+    },
+    {
+      "phase": "finetune",
+      "epoch": 1,
+      "train_loss": 0.052558461350260995,
+      "train_acc": 0.9931372549019608,
+      "val_loss": 0.01802580381433169,
+      "val_acc": 0.9944444444444445,
+      "seconds": 194.20225143432617
+    },
+    {
+      "phase": "finetune",
+      "epoch": 2,
+      "train_loss": 0.01801998758615524,
+      "train_acc": 0.9950980392156863,
+      "val_loss": 0.017747594157440795,
+      "val_acc": 0.9944444444444445,
+      "seconds": 181.07515263557434
+    },
+    {
+      "phase": "finetune",
+      "epoch": 3,
+      "train_loss": 0.012890337864119632,
+      "train_acc": 0.9990196078431373,
+      "val_loss": 0.01899655809522503,
+      "val_acc": 0.9944444444444445,
+      "seconds": 171.1474199295044
+    },
+    {
+      "phase": "finetune",
+      "epoch": 4,
+      "train_loss": 0.007203334955242919,
+      "train_acc": 0.9990196078431373,
+      "val_loss": 0.01589627279382613,
+      "val_acc": 0.9944444444444445,
+      "seconds": 177.9992597103119
+    },
+    {
+      "phase": "finetune",
+      "epoch": 5,
+      "train_loss": 0.0031590418424457312,
+      "train_acc": 1.0,
+      "val_loss": 0.014255228778347373,
+      "val_acc": 0.9944444444444445,
+      "seconds": 172.60664629936218
+    }
+  ],
+  "best_val_acc": 0.9944444444444445,
+  "class_names": [
+    "Sphynx",
+    "Bengal",
+    "Russian Blue",
+    "Persian",
+    "Chihuahua",
+    "Pug",
+    "Great Pyrenees",
+    "Beagle",
+    "Shiba Inu",
+    "Saint Bernard",
+    "Yorkshire Terrier",
+    "Boxer"
+  ]
+}
